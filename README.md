@@ -4,6 +4,8 @@
 
 *145 entrées — fragments 1 à 126, suivis des douteux et apocryphes (126a à 139).*
 
+Citation: [![DOI](https://zenodo.org/badge/1237852392.svg)](https://doi.org/10.5281/zenodo.20161124)
+
 ---
 
 ## DK 1
