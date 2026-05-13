@@ -1,6 +1,6 @@
 # Fragments d'Héraclite (édition Diels-Kranz)
 
-*Texte grec, traduction française, commentaire de pseudoLuc.(0.52497/jitipee.v9i2.381)*
+*Texte grec, traduction française, commentaire de pseudoLuc.(10.52497/jitipee.v9i2.381)*
 
 *145 entrées — fragments 1 à 126, suivis des douteux et apocryphes (126a à 139).*
 
